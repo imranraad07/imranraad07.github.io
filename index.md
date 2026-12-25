@@ -36,19 +36,23 @@ Note: **not** currently hiring PhD or Master's students.*
 
 ---
 
-### Reviewing and Community Services
+### Reviewing, Organizing and Community Services
 
 **Conference Committee:**
 
+- ISSTA 2027 (Research Track)
+- MSR 2027 (Technical Papers Track)
+- ICPC 2027 (Research Track)
 - ICSE 2027 (Research Track)
-- ICSME 2026 (Visions and Emerging Results Track)
+- SANER 2027 (Journal First Co-Chair and PC)
+- ICSME 2026 (Visions and Emerging Results Track) -- **Distinguished Reviewer Award**
 - ESEC/FSE 2026 (Ideas, Visions and Reflections Track)
 - AIware 2026 (Main Track)
 - SANER 2026 (Short Papers and Posters Track)
 - EASE 2026 (Short Papers and Emerging Results Track)
 - SIGCSE TS 2026 (Program Committee Reviewer)
 - AI IDE 2025 (FSE Workshop)
-- EASE 2025 (Short Paper Track)
+- EASE 2025 (Short Paper Track) -- **Distinguished Reviewer Award**
 - EASE 2025 (Learnings & Reflections within the Learnings/Reflections of Evaluation and Assessment projects in Software Engineering-track)
 
-**Journals:** Reviewer at journals such as IEEE Transactions on Software Engineering, ACM TOSEM, Empirical Software Engineering, Information and Software Technology, Automated Software Engineering.
+**Journals:** Reviewer at journals such as IEEE Transactions on Software Engineering (TSE), ACM Transactions on Software Engineering and Methodology (TOSEM), Elsevier Empirical Software Engineering, Elsevier Information and Software Technology, Springer Automated Software Engineering.
